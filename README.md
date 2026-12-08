@@ -1,4 +1,3 @@
-# Traffic-Light
 # Traffic Light Controller with VGA Display
 
 A Verilog FPGA project that controls a four-way (N/E/S/W) intersection and displays it live over VGA (640x480 @ 60 Hz), including traffic light signals and countdown timers for each direction.
@@ -38,3 +37,4 @@ A Verilog FPGA project that controls a four-way (N/E/S/W) intersection and displ
 ## Customization
 
 Change `LONG_TIME` and `SHORT_TIME` to adjust the signal timing.
+
