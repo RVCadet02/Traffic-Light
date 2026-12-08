@@ -33,7 +33,9 @@ A Verilog FPGA project that controls a four-way (N/E/S/W) intersection and displ
 2. Map the ports to your board's pins with a constraints file.
 3. Build, program the FPGA, and connect a VGA monitor.
 4. Press `reset`, then raise `start`.
-
+<p align="center">
+  <img src="images.jpg" width="400" alt="Digilent Nexys 4 DDR FPGA board">
+</p>
 ## Customization
 
 Change `LONG_TIME` and `SHORT_TIME` to adjust the signal timing.
